@@ -4,7 +4,7 @@ These are the team-maintained libraries for working with the Botball-approved iR
 
 The library is structured like so:
 
-File Name Prefix[^1]  | Purpose in Library
+File Name Prefix*  | Purpose in Library
 ------------- | -------------
 `createDrive`  | Driving, movement, and distance related functions for controlling the iRobot Create 2.0.
 `drive`  | Driving, movement, distance, and measurement related functions for using motors with the KIPR Link.
@@ -12,4 +12,4 @@ File Name Prefix[^1]  | Purpose in Library
 `singing` | Helper functions for playing sounds with the iRobot Create 2.0.
 `newmenu` | I have no idea.
 
-[^1]: A file name prefix is the file name without it's extension. So, `createDrive` would apply to both `createDrive.h` and `createDrive.c`.
+*: A file name prefix is the file name without it's extension. So, `createDrive` would apply to both `createDrive.h` and `createDrive.c`.
