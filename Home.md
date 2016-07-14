@@ -1,6 +1,6 @@
 Welcome to the Botball LACT Libraries wiki!
 
-These are the team-maintained libraries for working with the Botball-approved iRobot Create and KIPR Link devices. These are maintained by the Los Altos Botball team and may not be used by any other team.
+These are the team-maintained libraries for working with the Botball-approved iRobot Create 2.0 and KIPR Wallaby controller. The libraries may be used by any other team with our permission.
 
 The library is structured like so:
 
