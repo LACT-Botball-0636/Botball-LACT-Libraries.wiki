@@ -19,13 +19,12 @@ Drives the left and right motors at a set speed. This function is used in msleep
 `void right(float degrees, float radius)`,
 `void left(float degrees, flood radius)`
 
-Before using these 2 functions, check the header file to make sure that your wheel diameter and robot diameter are set according to your robot dimensions.
+Before using these 2 functions, check the header file to make sure that your wheel diameter and robot diameter are set according to your robot dimensions. Wallaby has precision up to about 2-3 degrees.
 
 `void forward(int distance)`
 
-Drives the robot forwards for a set distance in CM. The speed is currently defined in the header file. Parameter distance is a positive value.
+Drives the robot forwards for a set distance in CM. The speed is currently defined in the header file. Parameter distance is a positive value. Wallaby has precision up to about 1-2 cm. 
 
 `void backward(int distance)`
 
-Drives the robot backwards for a set distance in CM. The speed is currently defined in the header file. Parameter distance is a positive value.
-
+Drives the robot backwards for a set distance in CM. The speed is currently defined in the header file. Parameter distance is a positive value. Wallaby has precision up to about 1-2 cm.
