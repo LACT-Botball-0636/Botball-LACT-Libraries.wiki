@@ -1,4 +1,3 @@
-# Drive Libraries
 ### These are used for controlling the motors on a non-create driven Wallaby robot.
 
 `void drive_off()`
