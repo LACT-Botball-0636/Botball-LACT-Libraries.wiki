@@ -10,6 +10,6 @@ File Name Prefix*  | Purpose in Library
 `drive`  | Driving, movement, distance, and measurement related functions for using motors with the KIPR Link.
 `generic` | Helper functions used by both libraries which are also convenient for programming either controller.
 `singing` | Helper functions for playing sounds with the iRobot Create 2.0.
-`newmenu` | I have no idea.
+`newmenu` | Super Secret Stuff
 
 *: A file name prefix is the file name without it's extension. So, `createDrive` would apply to both `createDrive.h` and `createDrive.c`.
