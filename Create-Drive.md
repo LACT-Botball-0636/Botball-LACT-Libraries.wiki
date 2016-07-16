@@ -1,4 +1,4 @@
-### These are used for controlling the Create drive system using a Wallaby controller.
+### These are used for controlling the iRobot Create 2.0 using a Wallaby controller.
 
 `int create_wait_dist(int list)`
 
