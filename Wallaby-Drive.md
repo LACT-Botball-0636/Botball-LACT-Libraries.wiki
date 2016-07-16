@@ -1,4 +1,4 @@
-### These are used for controlling the motors on a non-create driven Wallaby robot.
+### These are used for controlling any robot with 2 powered, forward-facing motors. The main purpose is to facilitate basic usage of 4 movements: Forwards, Backwards, Left, and Right.
 
 `void drive_off()`
 
