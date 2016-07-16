@@ -29,6 +29,8 @@ Drives the robot forwards for a set distance in CM. The speed is currently defin
 
 Drives the robot backwards for a set distance in CM. The speed is currently defined in the header file. Parameter distance is a positive value. Wallaby has precision up to about 1-2 cm.
 
+### In Testing
+
 `void forward_gyro(int distance, int speed)`
 
 Uses the gyro built into the Wallaby to precisely drive straight. Still in testing.
