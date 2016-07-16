@@ -8,11 +8,11 @@ Waits until the Create has driven a certain distance. Distance is in MM. Functio
 
 Drives both the left and right motors until they have reached the set distance. Distance is in MM. Function returns 1 if successful and -1 if an irregular stop has occurred.
 
-'int create_right(int angle, int radius, int speed)`
+`int create_right(int angle, int radius, int speed)`
 
 Turns right at a certain angle, radius, and speed. Angle is in degrees. Radius is in MM. Speed is from 0-500. For negative speed values use create_left.
 
-'int create_left(int angle, int radius, int speed)`
+`int create_left(int angle, int radius, int speed)`
 
 Turns left at a certain angle, radius, and speed. Angle is in degrees. Radius is in MM. Speed is from 0-500. For negative speed values use create_right.
 
