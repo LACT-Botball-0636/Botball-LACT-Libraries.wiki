@@ -7,7 +7,7 @@ The library is structured like so:
 File Name Prefix*  | Purpose in Library
 ------------- | -------------
 `createDrive`  | Driving, movement, and distance related functions for controlling the iRobot Create 2.0.
-`drive`  | Driving, movement, distance, and measurement related functions for using motors with the KIPR Link.
+`drive`  | Driving, movement, distance, and measurement related functions for using motors with the KIPR Wallaby.
 `generic` | Helper functions used by both libraries which are also convenient for programming either controller.
 `singing` | Helper functions for playing sounds with the iRobot Create 2.0.
 `newmenu` | Super Secret Stuff
